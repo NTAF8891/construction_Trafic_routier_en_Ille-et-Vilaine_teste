@@ -1,0 +1,8 @@
+# Environnements Python
+.venv/
+.venv-1/
+__pycache__/
+.ipynb_checkpoints/
+
+# Résultats générés par le notebook (se recréent en relançant le notebook)
+data/Output/
