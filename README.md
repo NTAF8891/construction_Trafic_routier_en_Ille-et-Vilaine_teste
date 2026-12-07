@@ -59,5 +59,7 @@ Ensuite, exécuter le notebook en entier.
 ## Limites connues
 
 Je n'ai pas pu bien traiter mes informations, parce que je n'avais pas la logique métier pour les routes qui ont des données dans les deux sens : comment les gérer, par exemple ?
-
+il ya encore des choses a faire pour les stations repertorier et les vehicule poid lourd
 L'état du trafic n'existe que sur Rennes Métropole.
+
+Temps réel passé 3 heures
